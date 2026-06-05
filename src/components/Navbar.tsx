@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { Phone, Stethoscope, Menu, X } from "lucide-react";
-import { Link } from "wouter";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
